@@ -1,94 +1,6 @@
 [
   {
-    "text": "Die Online-Akte ist vollständig. Vollständig unvollständig an genau einer Stelle.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Reform ist auf dem Weg. Der Weg führt über drei Arbeitsgruppen und zwei Evaluierungen.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Bio-Tonne kommt seltener. Der Inhalt dafür häufiger und intensiver.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Stadt fördert Gründächer. Die Förderrichtlinie ist dicker als die Erde auf dem Dach.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Der Beauftragte für Bürokratieabbau hat eine Geschäftsstelle. Die hat inzwischen zwölf Mitarbeiter.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Der Bahnhof hat digitale Abfahrtsanzeigen. Angezeigt wird digital die Verspätung.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Behörde bietet Push-Benachrichtigungen. Inhalt: Bitte schauen Sie im Portal nach.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Stadt verbietet ineffiziente Heizungen. Effizient ist vorerst nur das Verbotsverfahren.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Regierung hat ein 100-Tage-Programm. Tag 101 beginnt die Auswertung der ersten 100 Tage.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Das Rollen- und Rechtekonzept ist fertig. Wer was darf, steht auf einem Whiteboard im Serverraum.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Der CO2-Rechner der Behörde ist online. Er rechnet vor allem die Dienstwagen der Gutachter ein.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Das Onlinezugangsgesetz ist erfüllt: Jeder Antrag hat jetzt einen Link zu einem PDF zum Ausdrucken.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Das Lastenrad wird gefördert. Der Antrag muss persönlich und ohne Lastenrad eingereicht werden.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Das Förderprogramm für Sanierung ist gestartet. Sanierungsbedürftig ist vor allem das Antragsportal.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Das Bürgerportal wurde barrierefrei gestaltet. Die Barriere ist jetzt nur noch das Passwort.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Regierung hat die Kurve gekriegt. Welche Kurve, bleibt Gegenstand der Nachbereitung.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Baustelle hat Nachtarbeit genehmigt. Tagsüber wird trotzdem gebaut – und nachts erklärt.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Das digitale Postfach ist voll. Die Entwarnung kommt per Brief.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Regierung prüft steuerliche Erleichterungen. Erleichtert ist vorerst nur die Prüfung.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Straße wurde frisch saniert. Drei Tage später kam der Versorger und suchte ein Kabel.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Das Amt bietet Chat-Beratung an. Der Chatbot empfiehlt, während der Öffnungszeiten persönlich vorbeizukommen.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Der Staatssekretär spricht von einem Kraftakt. Gemeint ist das Treppensteigen zur Pressekonferenz.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Das Entbürokratisierungsgesetz hat 220 Paragraphen. Weniger Bürokratie folgt in einer Verordnung.",
+    "text": "Das Bürgergeld heißt jetzt Grundsicherung. Die Formulare sind dieselben, nur das Logo ist neu.",
     "kategorie": "Regierung"
   },
   {
@@ -96,159 +8,27 @@
     "kategorie": "Infrastruktur"
   },
   {
-    "text": "Die Ampelschaltung ist optimiert. Optimiert auf den Dienstwagen des Planers.",
+    "text": "Die Regierung setzt auf Dialog. Der Dialog hat eine Warteschleife und Öffnungszeiten.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Ortsumgehung hat Lärmschutz. Geschützt vor Lärm ist, wer die Umgehung nicht benutzt.",
     "kategorie": "Infrastruktur"
   },
   {
-    "text": "Die Stadt will plastikfrei werden. Die Verbotsplaketten kommen in Plastikhüllen.",
+    "text": "Die Behörde führt E-Rechnungen ein. Eingeführt wird parallel die Papier-Sicherheitskopie.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Straße wurde verbreitert. Verengt wird sie durch die neue Baustelle daneben.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Stadt setzt auf Urban Mining. Abgebaut wird vorerst nur der Förderantrag dazu.",
     "kategorie": "Grüne Ideologie"
   },
   {
-    "text": "Die Begrünung der Fassade ist beschlossen. Die Fassade wartet noch auf die Statikprüfung der Kästen.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Klimafolgenabschätzung liegt vor. Abgeschätzt wird vor allem der Umfang der nächsten Abschätzung.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Der Starkregen-Leitfaden ist gedruckt. Laminieren ließ die Feuchtigkeit nicht zu.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Ladesäule steht. Der Strom kommt mit dem nächsten Förderbescheid.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Das Amt nutzt jetzt KI für Bescheide. Die KI hat schnell gelernt, dass man jeden Antrag erst einmal ablehnt.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Ladesäule ist da. Der Stromanschluss kommt mit der nächsten Förderperiode.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Der Trinkbrunnen gegen Hitze ist eingeweiht. Außer Betrieb wegen Frostschutz – im Juli.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Regierung setzt auf Bürgernähe. Nah sind die Bürger dem nächsten Termin in sechs Monaten.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Der Account ist freigeschaltet. Die Berechtigung dafür beantragt man in einem anderen System.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Der Minister fordert Tempo von den Ländern. Sein Haus liefert die Forderung pünktlich.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Maßnahme wirkt, sagt das Ministerium. Messen kann man es leider nicht.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Klimakonferenz endet mit einem Durchbruch: Man trifft sich nächstes Jahr wieder.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Behörde hat jetzt Instagram. Der letzte Post: Wir haben wegen Systemumstellung geschlossen.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Straße ist fertig asphaltiert. Morgen kommt der Tiefbau und sucht ein altes Rohr.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Regierung setzt auf Evidenz. Die Evidenz wartet noch auf die passende Studie.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Der Notfallplan Starkregen ist aktualisiert. Aktualisiert wurde das Datum auf dem Deckblatt.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Videoidentifizierung ist freigeschaltet. Das Licht im Amtszimmer reicht dafür nicht.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die digitale Zustellung ist aktiviert. Zugestellt wird eine Mail mit dem Hinweis, persönlich zu erscheinen.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Das Amt hat seine Server modernisiert. Der Neustart dauert nur noch halb so lang wie früher: zwei Tage.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Der Bahnübergang hat eine neue Schranke. Sie schließt zuverlässig – auch ohne Zug.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Das Portal speichert den Fortschritt automatisch. Fortschritt: Seite 1 von 7, seit Donnerstag.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Online-Terminbuchung ist ausgebucht bis 2029. Der Schalter hat noch freie Plätze – für 2031.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Behörde hat einen digitalen Assistenten. Er assistiert vor allem beim Weiterleiten.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die elektronische Akte kennt Versionierung. Version 14 heißt immer noch Entwurf.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Der Staatssekretär versprach Tempo. Die Sitzungsunterlage dazu hat 146 Seiten und kommt nächste Woche.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Brücke wurde in Rekordzeit geplant. Gebaut wird sie in Rekordzeit plus 15 Jahre.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Kommune fördert Balkonkraftwerke. Der Antrag braucht mehr Fläche als der Balkon.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Regierung hat einen Politikwechsel versprochen. Gewechselt wurden bisher die Türschilder.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Ankündigung war ambitioniert. Die Umsetzung ist jetzt ambitioniert angekündigt.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Das Sparpaket ist verabschiedet. Gespart wird vor allem an der Lesbarkeit der Begründung.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Hitzeaktionsplan-Übung war erfolgreich. Abgebrochen wurde sie wegen Hitze.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Das Fachverfahren unterstützt Mobile First. Zuerst mobil, dann fällt das WLAN aus.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Bio-Tonne wird nur noch alle vier Wochen geleert. Der Geruch ist dafür täglich frisch.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Gleiserneuerung läuft planmäßig. Der Plan sieht Ersatzverkehr bis auf Weiteres vor.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Das Entlastungspaket enthält Entlastungen. Die Bedingungen dazu sind noch belastend.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Online-Ausweisfunktion ist aktiviert. Der Kartenleser erkennt den Ausweis nur, wenn man ihn nicht benutzt.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Der digitale Bauantrag spart Wege. Dafür braucht man jetzt drei Portale und einen USB-Stick als Sicherheit.",
+    "text": "Das digitale Postfach ist voll. Die Entwarnung kommt per Brief.",
     "kategorie": "Digitalisierung"
   },
   {
@@ -256,223 +36,11 @@
     "kategorie": "Infrastruktur"
   },
   {
-    "text": "Die Stadt baut Parkplätze ab. Ausweichparkplätze gibt es ab der nächsten Stadtgrenze.",
+    "text": "Die Straße ist fertig asphaltiert. Morgen kommt der Tiefbau und sucht ein altes Rohr.",
     "kategorie": "Infrastruktur"
   },
   {
-    "text": "Der Ticket-Status lautet „in Klärung“. Geklärt ist bisher nur der Status.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Kommune verbietet Einwegplastik. Die Ersatzprodukte kommen in Einwegverpackung.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Stadt fördert Lastenfahrräder für Gewerbe. Das Gewerbe beantragt parallel einen Transporter.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Stadt prüft Trinkwasserbrunnen an Schulen. Geprüft wird, wer die Wartung bezahlt.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Der Radweg führt am Stau vorbei. Der Stau führt über den Radweg.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Regierung setzt auf Technologieoffenheit. Offen ist vor allem, welche Technologie.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Der neue Busbahnhof ist eröffnet. Die Busse halten weiter an der Baustelle davor.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Brücke wurde verstärkt. Verstärkt wurde vor allem der Prüfbericht danach.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Reform kommt in drei Stufen: Ankündigung, Verschiebung, Vergessen.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Das Update der Fachverfahren ist abgeschlossen. Jetzt fehlen nur noch die Daten aus dem alten System.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Anhörung war ergebnisoffen. Das Ergebnis lag trotzdem schon in der Schublade.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Kommune baut Ladeinfrastruktur aus. Die Ladesäule ist fertig, der Parkplatz davor noch nicht.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die digitale Terminvergabe kennt Kontingente. Das Kontingent für heute war gestern ausgebucht.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Behörde führt papierlose Akten ein. Der Drucker im Flur wurde vorsorglich aufgerüstet.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Carsharing-Station ist eröffnet. Die Autos stehen in der Nachbarstadt zur Wartung.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Regierung will die Mitte stärken. Gemeint ist die Mitte der Legislaturperiode.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Zwei-Faktor-Authentifizierung ist Pflicht. Der zweite Faktor ist ein Anruf beim Support.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Der Bericht zur urbanen Hitze ist erschienen. Gelesen wird er im klimatisierten Lesesaal.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Stadt verteilt Trinkwasser bei Hitze. Solange der Vorrat und die Öffnungszeiten reichen.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Bahnsteigkante wurde angepasst. Angepasst an einen Zug, der hier nicht mehr hält.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Der Arbeitskreis tagt regelmäßig. Ergebnisse werden bei Bedarf nachgereicht.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Der Sommer brach alle Hitzerekorde. Die Behörde brach dafür die Arbeit am Hitzeschutzplan ab – Urlaubszeit.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Regierung setzt auf Dialog. Der Dialog hat eine Warteschleife und Öffnungszeiten.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Solaranlage speist mittags nicht mehr ein, weil zu viel Sonne scheint. Willkommen in der Energiewende.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Das neue Fachverfahren kennt keine Medienbrüche. Dafür kennt es neue Fehlermeldungen.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Online-Zahlung ist freigeschaltet. Freigeschaltet wird die Buchung erst nach drei Werktagen.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Das Passwort muss 16 Zeichen, ein Sonderzeichen und eine Sachbearbeiter-Unterschrift enthalten.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Der Bahnsteig wurde erhöht. Die Züge halten jetzt tiefer – an einem anderen Gleis.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Autobahn hat eine neue Spur. Sie wird als Baustellenzufahrt genutzt.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Brücke hat ein Gewichtslimit. Das Schild dazu steht hinter der Brücke.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Das Klimaticket gilt in der gesamten Region. Die Region endet dort, wo der Bus wendet.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Regierung setzt auf Eigenverantwortung. Verantwortlich ist dafür ein neuer Beauftragter.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Regierung will liefern. Geliefert wurde bisher die Ankündigung der Lieferung.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Fahrbahnerneuerung ist abgeschlossen. Die Markierung folgt, sobald die Farbe da ist.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Batteriefabrik wurde gefeiert, gefördert und dann insolvent. Nachhaltig war nur die Pressemitteilung.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Stadt verbietet ineffiziente Klimageräte. Ineffizient läuft dafür die Genehmigung der Alternativen.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Fahrradstraße hat Vorrang. Vorrang hat trotzdem der Lieferverkehr von 6 bis 22 Uhr.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Behörde nutzt Low-Code. Der Code ist niedrig, die Wartezeit auf Freigaben hoch.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Stadt testet entsiegelte Flächen. Versiegelt bleibt der Termin für die nächste Entsiegelung.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Stadt setzt auf Quartiersgaragen. Das Quartier parkt weiter in der zweiten Reihe.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Regierung hat Prioritäten neu geordnet. Die alte Reihenfolge blieb zufällig gleich.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Behörde hat einen Chat im Portal. Der Chat speichert den Verlauf – lokal, auf Ihrem Rechner.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Der Bahnübergang ist seit 20 Minuten geschlossen. Ein Zug ist noch nicht in Sicht. Vertrauen ja.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Behörde empfiehlt Homeoffice bei Hitze. Empfohlen wird das von einem nicht klimatisierten Schreibtisch.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Website wurde relauncht. Die alten Links führen zuverlässig ins Leere.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Behörde reist klimafreundlich. Freundlich ist das Klima im ICE, wenn er fährt.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Der Klimawandel-Bericht der Stadt ist interaktiv. Interaktiv heißt: Scrollen durch 80 Seiten PDF.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Das Insektenhotel ist bezugsfertig. Die Insekten warten auf die Abnahme durch das Bauamt.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Der Kreisverkehr ist neu. Neu ist auch der Stau in allen vier Zufahrten.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Der Bahnhof wird kundenfreundlicher. Die einzige offene Tür führt jetzt direkt zur Baustelle.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Das Wasserstoffnetz ist fertig geplant. Der Wasserstoff dafür auch – nur geplant.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Nachhaltigkeitsstrategie hat Leitplanken. Die Leitplanken stehen noch im Lieferstau.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Der Gipfel endete ohne Ergebnis. Das Ergebnis lautet: weiterer Abstimmungsbedarf.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Das Heizungsgesetz ist vereinfacht. Man braucht jetzt nur noch einen Energieberater und einen Anwalt.",
+    "text": "Das Klimaschutzbudget ist aufgestockt. Aufgestockt wurde der Posten für externe Beratung.",
     "kategorie": "Grüne Ideologie"
   },
   {
@@ -480,231 +48,55 @@
     "kategorie": "Digitalisierung"
   },
   {
-    "text": "Die Solaranlage produziert Überschuss. Eingespeist wird er, sobald das Netz es erlaubt.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Verwaltung hat einen Innovationspreis gewonnen. Der Preis wurde per Fax bestätigt.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Der Gesetzentwurf ist schlank. Die Begründung dazu hat 340 Seiten.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Das Klimaschutzbudget ist aufgestockt. Aufgestockt wurde der Posten für externe Beratung.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Generalsanierung der Strecke ist abgeschlossen. Der erste Zug hatte trotzdem Verspätung – aus Tradition.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Behördensoftware unterstützt Dark Mode. Gemeint ist der Betrieb nach 16 Uhr.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Authentifizierung ist modernisiert. Modern heißt: App, SMS und noch ein Anruf zur Sicherheit.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Regierung will Vertrauen zurückgewinnen. Der Fahrplan dazu ist vertraulich.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die neue Login-Seite lädt in unter einer Sekunde. Danach wartet man drei Minuten auf die Freigabe.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Stadt öffnet kühle Kirchen bei Hitze. Geöffnet wird nach der Hitze, wegen der Orgelpflege.",
+    "text": "Der Bericht zur Klimafolgenanpassung ist fertig. Angepasst wird zuerst der Berichtstitel.",
     "kategorie": "Klimawandel (nicht existent)"
   },
   {
-    "text": "Das Klimaschutzteilkonzept ist beschlossen. Der Teil mit den Maßnahmen steht noch aus.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Brückenprüfung ist positiv. Positiv im Sinne von: weitere Prüfung erforderlich.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Das Gesetz wurde beschleunigt beraten. Die Beratung dauerte trotzdem drei Legislaturperioden.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Der Minister kündigt Konsequenzen an. Konsequent ist vor allem die Ankündigung.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Behörde hat einen digitalen Zwilling. Der echte Zwilling arbeitet weiterhin mit Excel.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Gleissanierung ist im Plan. Der Plan sieht Verspätungen als Betriebszustand vor.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Haltestelle wurde barrierefrei. Das Bordsteinabsenken erfolgt im Folgejahr.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Sanierung der Unterführung ist fertig. Fertig ist auch der Fahrstuhl – außer Betrieb.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Regierung will Tempo machen. Der Arbeitskreis dazu tagt vierteljährlich.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Schnittstelle ist standardisiert. Jede Abteilung nutzt ihren eigenen Standard.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Das Insektenhotel ist fertig. Die Insekten warten noch auf die Baugenehmigung.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Kommune verteilt Sonnencreme an Bedürftige. Bedürftig ist vor allem der Vorrat im Sommer.",
+    "text": "Die Stadt kauft mobile Klimageräte für Schulen. Gekauft, gelagert, im Sommer nicht verteilt.",
     "kategorie": "Klimawandel (nicht existent)"
   },
   {
-    "text": "Der Gesetzentwurf ist ressortabgestimmt. Nur die Ressorts wissen noch nichts davon.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Stadt fördert das Fahrrad. Die Abstellanlage ist hinter drei Baustellen erreichbar.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Pendlerpauschale steigt. Der Zug, mit dem man pendeln könnte, fällt dafür aus.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Das Regenwasser soll versickern. Die Kellerräume haben es verstanden.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Regierung spricht von einem Aufbruch. Aufgebrochen wird zunächst die Sitzordnung.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Das Ministerium misst seinen CO2-Fußabdruck – mit einem externen Gutachten, das eingeflogen wird.",
+    "text": "Die Stadt verteilt Trinkwasser bei Hitze. Solange der Vorrat und die Öffnungszeiten reichen.",
     "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Kommune fördert Lastenräder. Für die Abrechnung muss man allerdings persönlich mit dem Lastenrad erscheinen.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die Straße wurde verbreitert. Verengt wird sie durch die neue Baustelle daneben.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Cloud-Migration ist gelungen. Gefunden werden die Dateien nur noch mit der alten Ablage-Logik.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Der Klimaschutzbericht ist erschienen: Ziele verfehlt, aber voll im Rahmen der Erwartungen.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Der Bus fährt pünktlich ab. Ankunft ungewiss, weil die Strecke gerade gesperrt wurde.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Hitzeinsel-Messung läuft. Die Geräte stehen im Schatten der Messstation.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Umleitung ist bestens ausgeschildert. Leider führen alle Schilder zur gleichen Baustelle.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Stadt misst Hitzeinseln. Die Messgeräte stehen im klimatisierten Technikraum.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Regierung will Bürokratie abbauen. Dafür wurde ein ressortübergreifender Arbeitskreis eingerichtet.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Bahn investiert in Kapazität. Kapazität hat vor allem die Entschuldigungsdurchsage.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Das Dokumentenmanagement ist revisionssicher. Revidiert wird trotzdem per handschriftlichem Vermerk.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Stadt misst Luftqualität in Echtzeit. Die Echtzeit hat 48 Stunden Verzögerung.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Online-Hilfe verweist auf eine FAQ. Die FAQ verweist auf den Support. Der Support verweist auf die Online-Hilfe.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Behörde hat die E-Akte eingeführt. Der Papierordner dazu heißt jetzt „Backup“.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Behörde hat ein Servicekonto. Service bedeutet: Konto anlegen, dann anrufen.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Brücke wird saniert. Die Umleitung führt über die Brücke, die als Nächstes saniert wird.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Die Straße ist gesperrt wegen Bauarbeiten. Die Bauarbeiten sind gesperrt wegen fehlender Genehmigung.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Digitaler Personalausweis beantragt. Abholung bitte persönlich, mit dem alten Ausweis und Geduld.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Regierung will zuhören. Termine dafür vergibt das Sekretariat ab nächstem Quartal.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Behörde hat Single Sign-on. Einmal anmelden, zehnmal bestätigen.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Regierung räumt Versäumnisse ein. Einräumen dauert planmäßig bis nach der Sommerpause.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Klimaanpassungsmanagerin ist im Amt. Ihr Büro wird gerade angepasst – an die Hitze.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die Nachhaltigkeitsberichtspflicht greift. Berichtet wird zuverlässig über die Berichtspflicht.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Das Formular prüft Pflichtfelder in Echtzeit. Ausgefüllt wird es trotzdem dreimal.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Ortsdurchfahrt wird beruhigt. Beruhigt sind vor allem die Anwohner hinter der Umleitung.",
-    "kategorie": "Infrastruktur"
   },
   {
     "text": "Die Reformkommission empfiehlt Mut. Mutig ist vor allem die Länge des Gutachtens.",
     "kategorie": "Regierung"
   },
   {
-    "text": "Die Stadt pflanzt essbare Beete. Geerntet wird vor allem von Tauben und dem Mähroboter.",
+    "text": "Das Klimaschutzkonzept hat Soft Measures. Soft ist vor allem der Druck zur Umsetzung.",
     "kategorie": "Grüne Ideologie"
   },
   {
-    "text": "Die Brücke wurde nach dem Einsturz gründlich geprüft. Ergebnis: Sie war einsturzgefährdet.",
+    "text": "Der Tunnel bekommt Frischluft. Frisch ist die Luft, alt die Baustellenampel davor.",
     "kategorie": "Infrastruktur"
   },
   {
-    "text": "Das Bürgergeld heißt jetzt Grundsicherung. Die Formulare sind dieselben, nur das Logo ist neu.",
+    "text": "Die Regierung spricht von einem Aufbruch. Aufgebrochen wird zunächst die Sitzordnung.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Stadt fördert Lastenfahrräder für Gewerbe. Das Gewerbe beantragt parallel einen Transporter.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Behörde hat einen Knowledge-Graph. Wissen graphisch, Anträge weiterhin linear und lang.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Kommune will emissionsfreie Lieferzonen. Geliefert wird weiter mit Ausnahmegenehmigung.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Gleissanierung ist im Plan. Der Plan sieht Verspätungen als Betriebszustand vor.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Generalsanierung der Strecke ist abgeschlossen. Der erste Zug hatte trotzdem Verspätung – aus Tradition.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Regierung will Klarheit schaffen. Klar ist vorerst nur, dass nachgeschärft wird.",
     "kategorie": "Regierung"
   },
   {
@@ -712,63 +104,191 @@
     "kategorie": "Infrastruktur"
   },
   {
-    "text": "Der CO2-Preis steigt. Das Klimageld, das ihn ausgleichen soll, steigt auch – auf der Wunschliste.",
-    "kategorie": "Grüne Ideologie"
-  },
-  {
-    "text": "Die KI hilft bei der Antragsprüfung. Sie hat gelernt, dass „unvollständig“ immer passt.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die E-Akte wurde eingeführt. Damit sie nicht verloren geht, wird sie zusätzlich in Papier abgeheftet.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Umleitung ist ausgeschildert. Die Schilder stehen in der falschen Richtung.",
-    "kategorie": "Infrastruktur"
-  },
-  {
-    "text": "Der Bericht zur Klimafolgenanpassung ist fertig. Angepasst wird zuerst der Berichtstitel.",
-    "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Das Strategiepapier hat Vision. Umsetzung und Haushalt folgen in separaten Papieren.",
+    "text": "Die Regierung setzt auf Bürgernähe. Nah sind die Bürger dem nächsten Termin in sechs Monaten.",
     "kategorie": "Regierung"
-  },
-  {
-    "text": "Die Schul-Cloud ist sicher. So sicher, dass auch die Lehrer nicht reinkommen.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Das Zukunftspapier ist verabschiedet. Die Gegenwart arbeitet noch am Inhaltsverzeichnis.",
-    "kategorie": "Regierung"
-  },
-  {
-    "text": "Das Förderprogramm für Wärmepumpen ist verlängert. Verlängert hat sich auch die Warteliste der Installateure.",
-    "kategorie": "Grüne Ideologie"
   },
   {
     "text": "Die Wärmepumpe läuft effizient. Der Strom dafür kommt noch aus der nächsten Kohlemischung.",
     "kategorie": "Grüne Ideologie"
   },
   {
-    "text": "Der Hitzeschutzplan sieht kühle Aufenthaltsräume vor. Der Raum dafür ist noch nicht gefunden.",
+    "text": "Die Stadt plant ein Nahwärmenetz. Nah ist die Planung, fern die erste angeschlossene Heizung.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Der Notfallplan Starkregen ist aktualisiert. Aktualisiert wurde das Datum auf dem Deckblatt.",
     "kategorie": "Klimawandel (nicht existent)"
-  },
-  {
-    "text": "Die digitale Signatur ist rechtsgültig. Die Gegenstelle akzeptiert sie trotzdem nur ausgedruckt.",
-    "kategorie": "Digitalisierung"
-  },
-  {
-    "text": "Die Brücke wurde freigegeben. Für Radfahrer, Fußgänger und – nach Anmeldung – auch Autos.",
-    "kategorie": "Infrastruktur"
   },
   {
     "text": "Die Kommune will netzneutral heizen. Neutral ist vor allem die Temperatur im Wartezimmer.",
     "kategorie": "Grüne Ideologie"
   },
   {
-    "text": "Der neue Fahrkartenautomat ist barrierefrei. Die Rampe zum Automaten wird im nächsten Bauabschnitt gebaut.",
+    "text": "Die Wasserleitung wird erneuert. Erneuert wird die Straße darüber – nächstes Jahr wieder.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Verwaltung hat einen Innovationspreis gewonnen. Der Preis wurde per Fax bestätigt.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Der Klimawandel-Beirat tagt hybrid. Hybrid heißt: halb vor Ort, halb in der Warteschleife.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Gleiserneuerung läuft planmäßig. Der Plan sieht Ersatzverkehr bis auf Weiteres vor.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Fahrbahnerneuerung ist abgeschlossen. Die Markierung folgt, sobald die Farbe da ist.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Online-Hilfe verweist auf eine FAQ. Die FAQ verweist auf den Support. Der Support verweist auf die Online-Hilfe.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Kabinett tagt im Vertraulichen. Vertraulich ist, was man danach liest.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Nachhaltigkeitsberichtspflicht greift. Berichtet wird zuverlässig über die Berichtspflicht.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Regierung setzt auf Generationengerechtigkeit. Gerecht verteilt wird die Last auf die nächste Generation.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Der Starkregen-Kataster ist online. Online erreichbar, sobald das Rathaus-WLAN wieder steht.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Der Sommer brach alle Hitzerekorde. Die Behörde brach dafür die Arbeit am Hitzeschutzplan ab – Urlaubszeit.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Der Gesetzentwurf ist schlank. Die Begründung dazu hat 340 Seiten.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Das Insektenhotel ist bezugsfertig. Die Insekten warten auf die Abnahme durch das Bauamt.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Kommune fördert Lastenräder. Für die Abrechnung muss man allerdings persönlich mit dem Lastenrad erscheinen.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Der Staatssekretär verspricht unbürokratische Hilfe. Die Hilfe beginnt mit einer Bedarfsanalyse.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Das Entlastungspaket enthält Entlastungen. Die Bedingungen dazu sind noch belastend.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Regierung will liefern. Geliefert wurde bisher die Ankündigung der Lieferung.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Stadt testet weiße Dächer gegen Hitze. Getestet wird der Farbton im Ausschreibungsverfahren.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Brücke wird saniert. Die Umleitung führt über die Brücke, die als Nächstes saniert wird.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Der Account ist freigeschaltet. Die Berechtigung dafür beantragt man in einem anderen System.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Website wurde relauncht. Die alten Links führen zuverlässig ins Leere.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die digitale Terminvergabe kennt Kontingente. Das Kontingent für heute war gestern ausgebucht.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Stadt pflanzt essbare Beete. Geerntet wird vor allem von Tauben und dem Mähroboter.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Das Fachverfahren ist mandantenfähig. Mandantenfähig heißt: jeder sieht eine andere Fehlermeldung.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die App speichert biometrisch. Biometrisch erkannt wird, dass man doch das Passwort braucht.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Amt nutzt jetzt KI für Bescheide. Die KI hat schnell gelernt, dass man jeden Antrag erst einmal ablehnt.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Behörde hat die E-Akte eingeführt. Der Papierordner dazu heißt jetzt „Backup“.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Maßnahmenpaket ist geschnürt. Aufgeschnürt wird es in der nächsten Legislatur.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die neue Login-Seite lädt in unter einer Sekunde. Danach wartet man drei Minuten auf die Freigabe.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Der Bahnhof bekommt ein Dach. Das Dach bekommt Termine, der Regen keine.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Regierung will Tempo bei Genehmigungen. Genehmigt wird zunächst das Tempo-Papier.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Bio-Tonne wird nur noch alle vier Wochen geleert. Der Geruch ist dafür täglich frisch.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Der Minister kündigt Konsequenzen an. Konsequent ist vor allem die Ankündigung.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Ladesäule ist da. Der Stromanschluss kommt mit der nächsten Förderperiode.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Regierung will Bürokratie abbauen. Dafür wurde ein ressortübergreifender Arbeitskreis eingerichtet.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Behörde hat ein Servicekonto. Service bedeutet: Konto anlegen, dann anrufen.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die elektronische Akte kennt Versionierung. Version 14 heißt immer noch Entwurf.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Regenwasser soll versickern. Die Kellerräume haben es verstanden.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Das digitale Siegel ist fälschungssicher. Sicher ist, dass niemand es ohne Schulung erkennt.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Regierung hat die Kurve gekriegt. Welche Kurve, bleibt Gegenstand der Nachbereitung.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Umleitung ist ausgeschildert. Die Schilder stehen in der falschen Richtung.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Der Bahnsteigzugang ist modernisiert. Modernisiert heißt: Aufzug außer Betrieb, Treppe enger.",
     "kategorie": "Infrastruktur"
   },
   {
@@ -776,11 +296,275 @@
     "kategorie": "Klimawandel (nicht existent)"
   },
   {
+    "text": "Die Online-Zahlung ist freigeschaltet. Freigeschaltet wird die Buchung erst nach drei Werktagen.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Der Bus fährt pünktlich ab. Ankunft ungewiss, weil die Strecke gerade gesperrt wurde.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die digitale Bauakte ist lückenlos. Lückenlos ab dem Zeitpunkt, an dem man sie digital geführt hat.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Der Bahnhof hat digitale Abfahrtsanzeigen. Angezeigt wird digital die Verspätung.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Das Bürgerkonto synchronisiert Geräte. Synchronisiert wird vor allem die Fehlermeldung auf allen.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Haltestelle wurde barrierefrei. Das Bordsteinabsenken erfolgt im Folgejahr.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Ankündigung war ambitioniert. Die Umsetzung ist jetzt ambitioniert angekündigt.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Behördensoftware unterstützt Dark Mode. Gemeint ist der Betrieb nach 16 Uhr.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Ladesäule steht. Der Strom kommt mit dem nächsten Förderbescheid.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Das Zukunftspapier ist verabschiedet. Die Gegenwart arbeitet noch am Inhaltsverzeichnis.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Der CO2-Preis steigt. Das Klimageld, das ihn ausgleichen soll, steigt auch – auf der Wunschliste.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Regierung setzt auf Eigenverantwortung. Verantwortlich ist dafür ein neuer Beauftragter.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Der Hitzeplan empfiehlt Trinkpausen. Empfohlen von einem Gremium ohne Trinkwasser im Raum.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Der Radweg führt am Stau vorbei. Der Stau führt über den Radweg.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Der neue Fahrkartenautomat ist barrierefrei. Die Rampe zum Automaten wird im nächsten Bauabschnitt gebaut.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Das Förderprogramm für Wärmepumpen ist verlängert. Verlängert hat sich auch die Warteliste der Installateure.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Der Trinkbrunnen gegen Hitze ist eingeweiht. Außer Betrieb wegen Frostschutz – im Juli.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Stadt fördert das Fahrrad. Die Abstellanlage ist hinter drei Baustellen erreichbar.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Das Förderprogramm für Sanierung ist gestartet. Sanierungsbedürftig ist vor allem das Antragsportal.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
     "text": "Die Koalition hat rote Linien. Die Linien sind rot, verschiebbar und beidseitig interpretierbar.",
     "kategorie": "Regierung"
   },
   {
-    "text": "Das Zukunftsprogramm hat Meilensteine. Der erste Meilenstein ist die Definition der Meilensteine.",
+    "text": "Die Stadt setzt auf Shared Spaces. Geteilt wird vor allem die Verwirrung der Vorfahrt.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Schul-Cloud ist sicher. So sicher, dass auch die Lehrer nicht reinkommen.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Anhörung war ergebnisoffen. Das Ergebnis lag trotzdem schon in der Schublade.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Behörde nutzt Low-Code. Der Code ist niedrig, die Wartezeit auf Freigaben hoch.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Behörde nutzt Workflow-Management. Der Workflow managed vor allem Wartezeiten zwischen Schritten.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Der Starkregen-Leitfaden ist gedruckt. Laminieren ließ die Feuchtigkeit nicht zu.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Ampelschaltung ist optimiert. Optimiert auf den Dienstwagen des Planers.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Kommune kennzeichnet kühle Wege. Gekühlt sind die Wege auf der Karte, nicht draußen.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Brücke wurde freigegeben. Für Radfahrer, Fußgänger und – nach Anmeldung – auch Autos.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Regierung räumt Versäumnisse ein. Einräumen dauert planmäßig bis nach der Sommerpause.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Das Wasserstoffnetz ist fertig geplant. Der Wasserstoff dafür auch – nur geplant.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Stadt erneuert die Straßenbeleuchtung. Erneuert wird LED, ausgeschaltet bleibt die Hälfte.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Das Formular prüft Pflichtfelder in Echtzeit. Ausgefüllt wird es trotzdem dreimal.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Regierung will die Mitte stärken. Gemeint ist die Mitte der Legislaturperiode.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Klimaanpassungsmanagerin ist im Amt. Ihr Büro wird gerade angepasst – an die Hitze.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Online-Ausweisfunktion ist aktiviert. Der Kartenleser erkennt den Ausweis nur, wenn man ihn nicht benutzt.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Stadt verbietet ineffiziente Heizungen. Effizient ist vorerst nur das Verbotsverfahren.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Stadt prüft Trinkwasserbrunnen an Schulen. Geprüft wird, wer die Wartung bezahlt.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Stadt fördert grüne Dächer auf Garagen. Die Garage darunter bleibt fossil beheizt.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Der Gipfel endete ohne Ergebnis. Das Ergebnis lautet: weiterer Abstimmungsbedarf.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Behörde hat Single Sign-on. Einmal anmelden, zehnmal bestätigen.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Der Bahnübergang hat eine neue Schranke. Sie schließt zuverlässig – auch ohne Zug.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Klimafolgenabschätzung liegt vor. Abgeschätzt wird vor allem der Umfang der nächsten Abschätzung.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Bahn investiert in Kapazität. Kapazität hat vor allem die Entschuldigungsdurchsage.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Autobahn hat eine neue Spur. Sie wird als Baustellenzufahrt genutzt.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Das Portal speichert den Fortschritt automatisch. Fortschritt: Seite 1 von 7, seit Donnerstag.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Strategiepapier hat Vision. Umsetzung und Haushalt folgen in separaten Papieren.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Nachhaltigkeitsziele sind SMART. Spezifisch messbar bleibt vor allem der Berichtsumfang.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Online-Widerspruchsmöglichkeit ist da. Widersprochen wird dem fehlenden Upload-Button.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Der Starkregen-Workshop war gut besucht. Abgesagt werden musste nur der Outdoor-Teil.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Sanierung der Unterführung ist fertig. Fertig ist auch der Fahrstuhl – außer Betrieb.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Kommune verbietet Einwegplastik. Die Ersatzprodukte kommen in Einwegverpackung.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Stadt plant Schwammstadt-Quartiere. Schwammig ist vorerst der Zeitplan.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Behörde hat Open Data. Offen sind die Daten, geschlossen bleibt die Dokumentation dazu.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Stadt testet entsiegelte Flächen. Versiegelt bleibt der Termin für die nächste Entsiegelung.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Zwei-Faktor-Authentifizierung ist Pflicht. Der zweite Faktor ist ein Anruf beim Support.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Klimakonferenz endet mit einem Durchbruch: Man trifft sich nächstes Jahr wieder.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Online-Akte ist vollständig. Vollständig unvollständig an genau einer Stelle.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Brücke wurde verstärkt. Verstärkt wurde vor allem der Prüfbericht danach.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Nachhaltigkeitsstrategie hat Leitplanken. Die Leitplanken stehen noch im Lieferstau.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Carsharing-Station ist eröffnet. Die Autos stehen in der Nachbarstadt zur Wartung.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Autobahnbrücke wird ertüchtigt. Ertüchtigt ist der Stau bis zur nächsten Abfahrt.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Stadt baut Parkplätze ab. Ausweichparkplätze gibt es ab der nächsten Stadtgrenze.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Regierung setzt auf Technologieoffenheit. Offen ist vor allem, welche Technologie.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Stadt öffnet kühle Kirchen bei Hitze. Geöffnet wird nach der Hitze, wegen der Orgelpflege.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Der CO2-Rechner der Behörde ist online. Er rechnet vor allem die Dienstwagen der Gutachter ein.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Regierung hat einen Politikwechsel versprochen. Gewechselt wurden bisher die Türschilder.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Der Minister fordert Tempo von den Ländern. Sein Haus liefert die Forderung pünktlich.",
     "kategorie": "Regierung"
   },
   {
@@ -788,15 +572,231 @@
     "kategorie": "Infrastruktur"
   },
   {
-    "text": "Die Stadt hat ein Mobilitätskonzept. Es bewegt sich keinen Millimeter.",
+    "text": "Die Regierung setzt auf Evidenz. Die Evidenz wartet noch auf die passende Studie.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Der Koalitionsvertrag wird gelebt. Gelebt wird vor allem die Fußnote zu den Ausnahmen.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Brücke wurde nach dem Einsturz gründlich geprüft. Ergebnis: Sie war einsturzgefährdet.",
     "kategorie": "Infrastruktur"
   },
   {
-    "text": "Der Starkregen-Workshop war gut besucht. Abgesagt werden musste nur der Outdoor-Teil.",
+    "text": "Der Bericht zur urbanen Hitze ist erschienen. Gelesen wird er im klimatisierten Lesesaal.",
     "kategorie": "Klimawandel (nicht existent)"
   },
   {
-    "text": "Das Maßnahmenpaket ist geschnürt. Aufgeschnürt wird es in der nächsten Legislatur.",
+    "text": "Der digitale Bauantrag spart Wege. Dafür braucht man jetzt drei Portale und einen USB-Stick als Sicherheit.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Rollen- und Rechtekonzept ist fertig. Wer was darf, steht auf einem Whiteboard im Serverraum.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Regierung prüft steuerliche Erleichterungen. Erleichtert ist vorerst nur die Prüfung.",
     "kategorie": "Regierung"
+  },
+  {
+    "text": "Das Update der Fachverfahren ist abgeschlossen. Jetzt fehlen nur noch die Daten aus dem alten System.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Authentifizierung ist modernisiert. Modern heißt: App, SMS und noch ein Anruf zur Sicherheit.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Dokumentenmanagement ist revisionssicher. Revidiert wird trotzdem per handschriftlichem Vermerk.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Sparpaket ist verabschiedet. Gespart wird vor allem an der Lesbarkeit der Begründung.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Das Umweltamt empfiehlt Verzicht. Verzichtet wird auf konkrete Zahlen im Jahresbericht.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Der Minister spricht von einem Befreiungsschlag. Befreit wurde vor allem der Terminplan.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die KI hilft bei der Antragsprüfung. Sie hat gelernt, dass „unvollständig“ immer passt.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Onlinezugangsgesetz ist erfüllt: Jeder Antrag hat jetzt einen Link zu einem PDF zum Ausdrucken.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Baustelle hat Nachtarbeit genehmigt. Tagsüber wird trotzdem gebaut – und nachts erklärt.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die E-Akte wurde eingeführt. Damit sie nicht verloren geht, wird sie zusätzlich in Papier abgeheftet.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Reform ist auf dem Weg. Der Weg führt über drei Arbeitsgruppen und zwei Evaluierungen.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Behörde hat jetzt Instagram. Der letzte Post: Wir haben wegen Systemumstellung geschlossen.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Batteriefabrik wurde gefeiert, gefördert und dann insolvent. Nachhaltig war nur die Pressemitteilung.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Das Lastenrad wird gefördert. Der Antrag muss persönlich und ohne Lastenrad eingereicht werden.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Das Bürgerportal wurde barrierefrei gestaltet. Die Barriere ist jetzt nur noch das Passwort.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Bio-Tonne kommt seltener. Der Inhalt dafür häufiger und intensiver.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Das Klimaticket gilt in der gesamten Region. Die Region endet dort, wo der Bus wendet.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Behörde schult Mitarbeitende zu Hitze. Geschult wird im klimatisierten Seminarraum.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Umleitung ist bestens ausgeschildert. Leider führen alle Schilder zur gleichen Baustelle.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Videoidentifizierung ist freigeschaltet. Das Licht im Amtszimmer reicht dafür nicht.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Der Hitzeschutzplan sieht kühle Aufenthaltsräume vor. Der Raum dafür ist noch nicht gefunden.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Kommune fördert Lastenräder statt Zweitwagen. Der Zweitwagen steht weiter vor der Tür.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Der Gesetzentwurf ist ressortabgestimmt. Nur die Ressorts wissen noch nichts davon.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Behörde bietet Push-Benachrichtigungen. Inhalt: Bitte schauen Sie im Portal nach.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Stadt fördert Gründächer. Die Förderrichtlinie ist dicker als die Erde auf dem Dach.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Das Passwort muss 16 Zeichen, ein Sonderzeichen und eine Sachbearbeiter-Unterschrift enthalten.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Reformpaket ist ambitioniert. Ambitioniert ist die Zahl der begleitenden Arbeitsgruppen.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Der Ticket-Status lautet „in Klärung“. Geklärt ist bisher nur der Status.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Regierung setzt auf Dialogformate. Format: Podium, drei Statements, dann Schluss.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Regierung kündigt einen Neustart an. Gestartet wird mit der Suche nach dem Zündschlüssel.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Stadt baut eine Park&Ride-Anlage. Parken ja, Ride erst wenn der Bus wieder fährt.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Behörde reist klimafreundlich. Freundlich ist das Klima im ICE, wenn er fährt.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Behörde hat einen digitalen Assistenten. Er assistiert vor allem beim Weiterleiten.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Die Regierung hat Lehren gezogen. Gezogen wird die nächste Schublade mit denselben Akten.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Die Behörde testet ChatGPT-Support. Getestet wird, wie oft er auf das Formular verweist.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Der Bahnsteig wurde erhöht. Die Züge halten jetzt tiefer – an einem anderen Gleis.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Digitaler Personalausweis beantragt. Abholung bitte persönlich, mit dem alten Ausweis und Geduld.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Der Klimaschutzbericht ist erschienen: Ziele verfehlt, aber voll im Rahmen der Erwartungen.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Das Parlament ringt um Mehrheiten. Gerungen wird vor allem um die Sitzordnung in Ausschüssen.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Das Portal hat eine Merkliste. Gemerkt wird vor allem, dass der Link abgelaufen ist.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Ministerium misst seinen CO2-Fußabdruck – mit einem externen Gutachten, das eingeflogen wird.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die Kommune fördert Balkonkraftwerke. Der Antrag braucht mehr Fläche als der Balkon.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Kommune verteilt Sonnencreme an Bedürftige. Bedürftig ist vor allem der Vorrat im Sommer.",
+    "kategorie": "Klimawandel (nicht existent)"
+  },
+  {
+    "text": "Die digitale Signatur ist rechtsgültig. Die Gegenstelle akzeptiert sie trotzdem nur ausgedruckt.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Amt bietet Chat-Beratung an. Der Chatbot empfiehlt, während der Öffnungszeiten persönlich vorbeizukommen.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Das Heizungsgesetz ist vereinfacht. Man braucht jetzt nur noch einen Energieberater und einen Anwalt.",
+    "kategorie": "Grüne Ideologie"
+  },
+  {
+    "text": "Die Radbrücke ist freigegeben. Freigegeben für Radfahrer mit Anmeldung und Helmpflichtschild.",
+    "kategorie": "Infrastruktur"
+  },
+  {
+    "text": "Die Online-Terminbuchung ist ausgebucht bis 2029. Der Schalter hat noch freie Plätze – für 2031.",
+    "kategorie": "Digitalisierung"
+  },
+  {
+    "text": "Der Arbeitskreis tagt regelmäßig. Ergebnisse werden bei Bedarf nachgereicht.",
+    "kategorie": "Regierung"
+  },
+  {
+    "text": "Das Amt hat seine Server modernisiert. Der Neustart dauert nur noch halb so lang wie früher: zwei Tage.",
+    "kategorie": "Digitalisierung"
   }
 ]
